@@ -1,5 +1,9 @@
 # SUNSET GRAND PRIX
 
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Cervus121212/swift-falcon-73/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Cervus121212/swift-falcon-73/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
 A top-down racing game for make.fun's **best racing game** bounty: 3 laps
 around the Sunset Circuit against 3 AI rivals, in a desktop browser, from
 static files only — no network requests, no libraries.
@@ -42,3 +46,7 @@ requests) and a two-run determinism check of `main.ts`.
 
 `MAKEFUN_OUTPUT_DIR=out node main.ts` copies `game/` and `screenshots/` to
 the output and writes `dossier.json` with the kit's vendored library.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=hb8k835f&utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
